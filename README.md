@@ -219,3 +219,6 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 ---
 
 **Note**: This scanner is designed for Clawdbot skill repositories but can be adapted for other AI agent frameworks.
+## Download History
+
+[![Download History](https://skill-history.com/chart/jeffvsutherland/agent-security-framework.svg)](https://skill-history.com/jeffvsutherland/agent-security-framework)
